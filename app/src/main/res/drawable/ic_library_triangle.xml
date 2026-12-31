@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- 建筑主体地平基准线（细腻修长） -->
+    <path
+        android:pathData="M1.4,19.2 L22.6,19.2"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="1.15"
+        android:strokeLineCap="round" />
+
+    <!-- 左侧斜坡三角山墙 + 标志性建筑退缝 -->
+    <path
+        android:pathData="M2.2,19.2 L7.0,6.2 L8.0,6.2"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="1.15"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- 左侧三角门洞 -->
+    <path
+        android:pathData="M4.0,19.2 L4.9,16.8 L5.8,19.2"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="0.95"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- 主体斜切玻璃幕墙梯形外轮廓 -->
+    <path
+        android:pathData="M6.8,19.2 L8.9,4.6 L19.2,6.6 L21.7,19.2"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- 极细透视玻璃竖向棂线（高级建筑感） -->
+    <path
+        android:pathData="M9.9,19.2 L11.3,5.1"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="0.65"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M12.9,19.2 L13.7,5.5"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="0.65"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M15.9,19.2 L16.0,6.0"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="0.65"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M18.9,19.2 L18.2,6.4"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="0.65"
+        android:strokeLineCap="round" />
+</vector>
