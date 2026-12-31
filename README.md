@@ -11,13 +11,17 @@
 
 ## 界面预览
 
-| 书架首页（宣纸暖釉） | 沉浸式正文阅读 | 跨书问问 2.0 |
+| 书架首页（宣纸暖釉） | 沉浸式正文阅读 | 小荟荐书 |
 | :---: | :---: | :---: |
-| <img src="docs/screenshots/bookshelf-day.png" width="240" /> | <img src="docs/screenshots/reader-immersive.png" width="240" /> | <img src="docs/screenshots/cross-book-ask.png" width="240" /> |
+| <img src="docs/screenshots/bookshelf-day.jpg" width="240" /> | <img src="docs/screenshots/reader-immersive.jpg" width="240" /> | <img src="docs/screenshots/discover-recommend.jpg" width="240" /> |
 
-| 发现与榜单导读 | 夜间纯黑 OLED 书架 | 阅读统计与热力图 |
+| 发现与榜单导读 | 夜间深色书架 | 阅读统计 |
 | :---: | :---: | :---: |
-| <img src="docs/screenshots/discover-rank.png" width="240" /> | <img src="docs/screenshots/bookshelf-night.png" width="240" /> | <img src="docs/screenshots/stats-night.png" width="240" /> |
+| <img src="docs/screenshots/discover-rank.jpg" width="240" /> | <img src="docs/screenshots/bookshelf-night.jpg" width="240" /> | <img src="docs/screenshots/stats-night.jpg" width="240" /> |
+
+| 跨书问问 2.0 | | |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/cross-book-ask.jpg" width="240" /> | | |
 
 ---
 
